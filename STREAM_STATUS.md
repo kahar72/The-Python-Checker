@@ -1,5 +1,5 @@
 # 📺 IPTV Health Report
-**Last Checked:** 2026-12-21 14:35:26 (SGT)
+**Last Checked:** 2026-12-22 00:11:34 (SGT)
 
 | Channel Name | Status | Type | Result |
 | :--- | :--- | :--- | :--- |
@@ -28,7 +28,7 @@
 | Astro Ria | ⚠️ Restricted | HLS (.m3u8) | 403 (Requires Key/Token) |
 | Astro Ria | ✅ Online | HLS (.m3u8) | 200 OK |
 | Astro Prima | ❌ Offline | HLS (.m3u8) | Error 401 |
-| Astro Prima | ✅ Online | HLS (.m3u8) | 200 OK |
+| Astro Prima | ❌ Offline | HLS (.m3u8) | Error 504 |
 | Astro Citra | ❌ Offline | HLS (.m3u8) | Error 504 |
 | Astro Citra | ✅ Online | HLS (.m3u8) | 200 OK |
 | Astro Warna | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
@@ -41,12 +41,12 @@
 | Asian | ✅ Online | DASH (.mpd) | 200 OK |
 | Local | ✅ Online | DASH (.mpd) | 200 OK |
 | Lifestyle | ✅ Online | DASH (.mpd) | 200 OK |
-| SCTV | ❌ Offline | DASH (.mpd) | Error 404 |
-| Indosiar | ❌ Offline | DASH (.mpd) | Error 404 |
+| SCTV | ✅ Online | DASH (.mpd) | 200 OK |
+| Indosiar | ✅ Online | DASH (.mpd) | 200 OK |
 | Trans TV | ❌ Failed | HLS (.m3u8) | Timeout/Down |
 | Trans7 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
 | TVRI | ❌ Offline | HLS (.m3u8) | Error 406 |
-| RCTI | ❌ Offline | HLS (.m3u8) | Error 429 |
+| RCTI | ⚠️ Restricted | HLS (.m3u8) | 403 (Requires Key/Token) |
 | MNCTV | ⚠️ Restricted | HLS (.m3u8) | 403 (Requires Key/Token) |
 | ANTV | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | RTV | ✅ Online | HLS (.m3u8) | 200 OK |
@@ -74,7 +74,7 @@
 | France24 | ❌ Offline | DASH (.mpd) | Error 404 |
 | Russia Today | ✅ Online | HLS (.m3u8) | 200 OK |
 | Love Nature | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
-| Animal Planet | ❌ Failed | HLS (.m3u8) | Timeout/Down |
+| Animal Planet | ✅ Online | HLS (.m3u8) | 200 OK |
 | History Channel | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | H2 Channel | ✅ Online | HLS (.m3u8) | 200 OK |
 | Discovery Channel | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
@@ -90,7 +90,7 @@
 | TLC | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | Smithsonian Channel | ✅ Online | HLS (.m3u8) | 200 OK |
 | Travel Channel | ✅ Online | HLS (.m3u8) | 200 OK |
-| Outdoor Channel | ❌ Failed | HLS (.m3u8) | Timeout/Down |
+| Outdoor Channel | ✅ Online | HLS (.m3u8) | 200 OK |
 | World Fishing Network | ✅ Online | HLS (.m3u8) | 200 OK |
 | National Geographic | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | Nat Geo Wild | ✅ Online | HLS (.m3u8) | 200 OK |
@@ -144,7 +144,7 @@
 | Fox Soccer Plus | ✅ Online | DASH (.mpd) | 200 OK |
 | CBS Sports Network | ✅ Online | HLS (.m3u8) | 200 OK |
 | CBS Sports Golazo Network | ✅ Online | DASH (.mpd) | 200 OK |
-| Fox Deportes | ✅ Online | HLS (.m3u8) | 200 OK |
+| Fox Deportes | ❌ Failed | HLS (.m3u8) | Timeout/Down |
 | TUDN | ✅ Online | HLS (.m3u8) | 200 OK |
 | beIN SPORTS 2 AU | ✅ Online | DASH (.mpd) | 200 OK |
 | beIN SPORTS 3 AU | ✅ Online | DASH (.mpd) | 200 OK |
@@ -168,7 +168,7 @@
 | USA Network East | ✅ Online | HLS (.m3u8) | 200 OK |
 | NBC New York | ✅ Online | DASH (.mpd) | 200 OK |
 | 805 Astro Sports UHD | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
-| Astro Grandstand | ✅ Online | HLS (.m3u8) | 200 OK |
+| Astro Grandstand | ❌ Offline | HLS (.m3u8) | Error 504 |
 | Sky Sports Premier League | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sports Main Event | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sports Ultra 1 | ✅ Online | HLS (.m3u8) | 200 OK |
@@ -177,7 +177,7 @@
 | Sky Sport 2 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sport 3 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sport 4 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Sky Sport 5 | ⚠️ Restricted | HLS (.m3u8) | 403 (Requires Key/Token) |
+| Sky Sport 5 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sport 6 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sport 7 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sky Sport Premier League | ✅ Online | HLS (.m3u8) | 200 OK |
@@ -195,19 +195,6 @@
 | beIN SPORTS USA | ✅ Online | HLS (.m3u8) | 200 OK |
 | beIN SPORTS Español | ✅ Online | DASH (.mpd) | 200 OK |
 | beIN SPORTS XTRA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 1 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 2 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 3 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 4 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 5 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 6 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 7 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 8 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 9 QA | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 1 TR | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 2 TR | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 3 TR | ✅ Online | HLS (.m3u8) | 200 OK |
-| beIN SPORTS 4 TR | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sukan+ | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | Astro Arena | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | Astro Arena Bola | ❌ Offline | HLS (.m3u8) | Error 504 |
@@ -251,8 +238,8 @@
 | TSN 3 | ✅ Online | DASH (.mpd) | 200 OK |
 | TSN 4 | ✅ Online | DASH (.mpd) | 200 OK |
 | TSN 5 | ✅ Online | DASH (.mpd) | 200 OK |
-| Sportsnet One | ✅ Online | HLS (.m3u8) | 200 OK |
-| Sportsnet World | ❌ Failed | HLS (.m3u8) | Timeout/Down |
+| Sportsnet One | ❌ Failed | HLS (.m3u8) | Timeout/Down |
+| Sportsnet World | ✅ Online | HLS (.m3u8) | 200 OK |
 | Sportsnet 360 | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
 | Sportsnet Ontario | ✅ Online | DASH (.mpd) | 200 OK |
 | STARZPLAY Sports 1 | ⚠️ Restricted | DASH (.mpd) | 403 (Requires Key/Token) |
@@ -286,12 +273,12 @@
 | DAZN 3 PT | ✅ Online | HLS (.m3u8) | 200 OK |
 | DAZN 4 PT | ✅ Online | HLS (.m3u8) | 200 OK |
 | DAZN 5 PT | ✅ Online | HLS (.m3u8) | 200 OK |
-| Sport TV 1 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
-| Sport TV 2 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
-| Sport TV 3 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
-| Sport TV 4 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
-| Sport TV 5 | ❌ Failed | HLS (.m3u8) | Timeout/Down |
-| Eleven Sports 1 4K | ✅ Online | HLS (.m3u8) | 200 OK |
+| Sport TV 1 | ✅ Online | HLS (.m3u8) | 200 OK |
+| Sport TV 2 | ✅ Online | HLS (.m3u8) | 200 OK |
+| Sport TV 3 | ✅ Online | HLS (.m3u8) | 200 OK |
+| Sport TV 4 | ✅ Online | HLS (.m3u8) | 200 OK |
+| Sport TV 5 | ✅ Online | HLS (.m3u8) | 200 OK |
+| Eleven Sports 1 4K | ❌ Offline | HLS (.m3u8) | Error 404 |
 | Eleven Sports 1 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Eleven Sports 2 | ✅ Online | HLS (.m3u8) | 200 OK |
 | Eleven Sports 3 | ✅ Online | HLS (.m3u8) | 200 OK |
@@ -308,13 +295,6 @@
 | NOVA SPORT 2 | ✅ Online | DASH (.mpd) | 200 OK |
 | SPORT 1 | ✅ Online | DASH (.mpd) | 200 OK |
 | SPORT 2 | ✅ Online | DASH (.mpd) | 200 OK |
-| Supersport 1 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Supersport 2 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Supersport 3 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Supersport 4 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Supersport 5 | ✅ Online | HLS (.m3u8) | 200 OK |
-| Supersport 6 | ❌ Offline | HLS (.m3u8) | Error 404 |
-| Supersport 7 | ❌ Offline | HLS (.m3u8) | Error 404 |
 | Eurosport 1 | ✅ Online | DASH (.mpd) | 200 OK |
 | Eurosport 2 | ✅ Online | DASH (.mpd) | 200 OK |
 | GO3 Sport 1 | ✅ Online | DASH (.mpd) | 200 OK |
